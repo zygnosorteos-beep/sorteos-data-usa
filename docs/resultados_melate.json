@@ -1,5 +1,122 @@
 [
   {
+    "idConcurso": 1690,
+    "fecha": "2026-11-28",
+    "numeros": [
+      13,
+      19,
+      24,
+      25,
+      27,
+      30
+    ],
+    "adicional": 1
+  },
+  {
+    "idConcurso": 1689,
+    "fecha": "2026-11-24",
+    "numeros": [
+      6,
+      7,
+      8,
+      17,
+      18,
+      33
+    ],
+    "adicional": 28
+  },
+  {
+    "idConcurso": 1688,
+    "fecha": "2026-11-21",
+    "numeros": [
+      4,
+      7,
+      16,
+      19,
+      29,
+      32
+    ],
+    "adicional": 21
+  },
+  {
+    "idConcurso": 1687,
+    "fecha": "2026-11-17",
+    "numeros": [
+      2,
+      12,
+      20,
+      23,
+      28,
+      31
+    ],
+    "adicional": 5
+  },
+  {
+    "idConcurso": 1686,
+    "fecha": "2026-11-14",
+    "numeros": [
+      7,
+      9,
+      10,
+      19,
+      28,
+      38
+    ],
+    "adicional": 18
+  },
+  {
+    "idConcurso": 1685,
+    "fecha": "2026-11-10",
+    "numeros": [
+      5,
+      11,
+      12,
+      33,
+      38,
+      39
+    ],
+    "adicional": 7
+  },
+  {
+    "idConcurso": 1684,
+    "fecha": "2026-11-07",
+    "numeros": [
+      8,
+      12,
+      13,
+      17,
+      22,
+      26
+    ],
+    "adicional": 32
+  },
+  {
+    "idConcurso": 1683,
+    "fecha": "2026-11-03",
+    "numeros": [
+      6,
+      7,
+      11,
+      24,
+      25,
+      38
+    ],
+    "adicional": 35
+  },
+  {
+    "idConcurso": 1682,
+    "fecha": "2026-10-31",
+    "numeros": [
+      15,
+      20,
+      21,
+      30,
+      31,
+      32
+    ],
+    "adicional": 11
+  },
+  {
     "idConcurso": 1681,
     "fecha": "2026-10-27",
     "numeros": [

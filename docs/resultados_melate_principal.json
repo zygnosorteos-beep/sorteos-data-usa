@@ -1,5 +1,200 @@
 [
   {
+    "idConcurso": 4298,
+    "fecha": "2026-11-29",
+    "numeros": [
+      24,
+      32,
+      35,
+      47,
+      49,
+      52
+    ],
+    "adicional": 45
+  },
+  {
+    "idConcurso": 4297,
+    "fecha": "2026-11-27",
+    "numeros": [
+      4,
+      6,
+      7,
+      8,
+      18,
+      53
+    ],
+    "adicional": 54
+  },
+  {
+    "idConcurso": 4296,
+    "fecha": "2026-11-25",
+    "numeros": [
+      6,
+      11,
+      14,
+      22,
+      37,
+      53
+    ],
+    "adicional": 39
+  },
+  {
+    "idConcurso": 4295,
+    "fecha": "2026-11-22",
+    "numeros": [
+      7,
+      38,
+      51,
+      52,
+      55,
+      56
+    ],
+    "adicional": 16
+  },
+  {
+    "idConcurso": 4294,
+    "fecha": "2026-11-20",
+    "numeros": [
+      5,
+      13,
+      20,
+      31,
+      33,
+      43
+    ],
+    "adicional": 45
+  },
+  {
+    "idConcurso": 4293,
+    "fecha": "2026-11-18",
+    "numeros": [
+      2,
+      16,
+      21,
+      43,
+      44,
+      49
+    ],
+    "adicional": 20
+  },
+  {
+    "idConcurso": 4292,
+    "fecha": "2026-11-15",
+    "numeros": [
+      7,
+      12,
+      17,
+      41,
+      42,
+      55
+    ],
+    "adicional": 31
+  },
+  {
+    "idConcurso": 4291,
+    "fecha": "2026-11-13",
+    "numeros": [
+      23,
+      29,
+      31,
+      33,
+      38,
+      40
+    ],
+    "adicional": 32
+  },
+  {
+    "idConcurso": 4290,
+    "fecha": "2026-11-11",
+    "numeros": [
+      10,
+      16,
+      20,
+      33,
+      45,
+      52
+    ],
+    "adicional": 23
+  },
+  {
+    "idConcurso": 4289,
+    "fecha": "2026-11-08",
+    "numeros": [
+      14,
+      19,
+      37,
+      42,
+      54,
+      55
+    ],
+    "adicional": 20
+  },
+  {
+    "idConcurso": 4288,
+    "fecha": "2026-11-06",
+    "numeros": [
+      8,
+      15,
+      19,
+      21,
+      26,
+      51
+    ],
+    "adicional": 9
+  },
+  {
+    "idConcurso": 4287,
+    "fecha": "2026-11-04",
+    "numeros": [
+      6,
+      18,
+      20,
+      23,
+      32,
+      41
+    ],
+    "adicional": 10
+  },
+  {
+    "idConcurso": 4286,
+    "fecha": "2026-11-01",
+    "numeros": [
+      11,
+      30,
+      41,
+      43,
+      51,
+      54
+    ],
+    "adicional": 26
+  },
+  {
+    "idConcurso": 4285,
+    "fecha": "2026-10-30",
+    "numeros": [
+      16,
+      19,
+      22,
+      36,
+      51,
+      55
+    ],
+    "adicional": 47
+  },
+  {
+    "idConcurso": 4284,
+    "fecha": "2026-10-28",
+    "numeros": [
+      11,
+      12,
+      24,
+      26,
+      34,
+      49
+    ],
+    "adicional": 1
+  },
+  {
     "idConcurso": 4283,
     "fecha": "2026-10-25",
     "numeros": [
