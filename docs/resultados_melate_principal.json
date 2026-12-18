@@ -1,5 +1,18 @@
 [
   {
+    "idConcurso": 4305,
+    "fecha": "2026-12-16",
+    "numeros": [
+      4,
+      10,
+      33,
+      40,
+      42,
+      48
+    ],
+    "adicional": 52
+  },
+  {
     "idConcurso": 4304,
     "fecha": "2026-12-13",
     "numeros": [
